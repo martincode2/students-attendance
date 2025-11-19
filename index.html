@@ -1,0 +1,26 @@
+<!--/frontend/index.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Attendance Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Attendance Management</h1>
+
+  <!-- Form to add student -->
+  <form id="studentForm">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="number" id="age" placeholder="Age" required>
+    <input type="text" id="className" placeholder="Class" required>
+    <button type="submit">Add Student</button>
+  </form>
+
+  <!-- Student list -->
+  <h2>All Students</h2>
+  <ul id="studentList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
